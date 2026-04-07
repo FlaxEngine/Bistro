@@ -1,7 +1,7 @@
 {
 	"ID": "f07b91794a93fc3e7f3777b8b03f113b",
 	"TypeName": "FlaxEngine.SceneAsset",
-	"EngineBuild": 6805,
+	"EngineBuild": 6910,
 	"Data": [
 		{
 			"ID": "f07b91794a93fc3e7f3777b8b03f113b",
@@ -29686,10 +29686,16 @@
 					"Z": 0.0
 				}
 			},
-			"FogDensity": 0.029999999329447748,
-			"StartDistance": 1000.0,
+			"FogDensity": 0.05000000074505806,
+			"FogInscatteringColor": {
+				"R": 0.38080018758773804,
+				"G": 0.5388997793197632,
+				"B": 0.8500000238418579,
+				"A": 1.0
+			},
+			"StartDistance": 4000.0,
 			"DirectionalInscatteringLight": "7c9924a040ca9b0d98e50f9dd1eb0e40",
-			"VolumetricFogEnable": true
+			"VolumetricFogExtinctionScale": 0.5
 		},
 		{
 			"ID": "ccd36f3b46219a88a66b1ab78761618a",
