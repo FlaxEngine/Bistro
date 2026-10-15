@@ -1,7 +1,7 @@
 {
 	"ID": "e600e6c141d92680c32f63842ca9777f",
 	"TypeName": "FlaxEditor.Content.Settings.GraphicsSettings",
-	"EngineBuild": 6910,
+	"EngineBuild": 7012,
 	"Data": {
 	"UseVSync": false,
 	"AAQuality": 2,
@@ -11,8 +11,11 @@
 	"ShadowsQuality": 2,
 	"ShadowMapsQuality": 1,
 	"AllowCSMBlending": false,
+	"OcclusionCulling": null,
+	"OcclusionBufferedFrames": 2,
+	"OcclusionBoundsScale": 1.1,
 	"DefaultProbeResolution": 128,
-	"UseHDRProbes": true,
+	"DefaultProbeCubemapFormat": 1,
 	"EnableGlobalSDF": false,
 	"GlobalSDFDistance": 10000.0,
 	"GlobalSDFQuality": 2,
@@ -41,12 +44,16 @@
 			"BounceIntensity": 1.0,
 			"TemporalResponse": 0.9,
 			"Distance": 20000.0,
+			"IndirectShadowsStrength": 1.0,
 			"FallbackIrradiance": {
 				"R": 0.0,
 				"G": 0.0,
 				"B": 0.0,
 				"A": 0.0
-			}
+			},
+			"IndirectResolution": 1,
+			"Reflections": 1,
+			"ReflectionsResolution": 1
 		},
 		"Bloom": {
 			"OverrideFlags": 0,
@@ -192,7 +199,7 @@
 			"LutWeight": 1.0
 		},
 		"EyeAdaptation": {
-			"OverrideFlags": 0,
+			"OverrideFlags": 1,
 			"Mode": 2,
 			"SpeedUp": 3.0,
 			"SpeedDown": 10.0,
